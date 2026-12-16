@@ -199,4 +199,4 @@ Per supporto o segnalazioni:
 
 Leggi la nostra Privacy Policy:
 
-👉 https://armandocorradini.github.io/formemo/
+👉 [https://armandocorradini.github.io/formemo/](https://armandocorradini.github.io/formemo/privacy.html)
