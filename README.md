@@ -1,202 +1,246 @@
 # ForMemo
 
-ForMemo è un'app iOS progettata per aiutarti a organizzare attività, promemoria, note, checklist di viaggio o progetto, documenti, carte fedeltà, biglietti e credenziali personali in modo semplice, intuitivo ed efficace.
-
-## ✨ Funzionalità
-
-* Creazione rapida di attività
-* Promemoria intelligenti e notifiche alla scadenza
-* Sveglia opzionale alla scadenza
-* Promemoria anticipati personalizzabili
-* Dashboard con attività in ritardo, attività previste per oggi, attività imminenti ed elementi aperti di recente
-* Nuova vista Riepilogo con attività, note, documenti, Wallet, checklist e Cassaforte
-* Notifica globale opzionale da 1 a 7 giorni prima
-* Gestione personalizzabile del badge app
-* Promemoria basati sulla posizione
-* Visualizzazione attività su mappa con pin interattivi
-* Supporto Snooze e Riprogramma
-* Snooze manuale per attività già scadute
-* Attività ricorrenti orarie, giornaliere, settimanali, mensili e annuali
-* Filtri avanzati per categoria, priorità e scadenza
-* Supporto alle attività senza scadenza
-* Vista Lista, Agenda, 1–7 Giorni, Gruppi, Settimanale, Calendario e Mappa
-* Stile delle righe delle attività completamente personalizzabile (angoli, bordi e materiali)
-* Evidenziazione intelligente delle attività importanti
-* Allegati completi (documenti, immagini, scansioni e audio)
-* Creazione, modifica e organizzazione di note con grassetto, corsivo, sottolineato ed elenchi puntati, con trattini e numerati
-* Condivisione e importazione di note da Note di Apple
-* Widget per accedere rapidamente alle principali funzionalità di ForMemo dalla schermata Home
-* Checklist di Viaggio o progetto organizzate in sezioni e basate su modelli personalizzabili
-* Modelli pronti all’uso per checklist
-* Importazione ed esportazione checklist
-* Gestione documenti e scadenze
-* Nuovo campo nei documenti per ricordare dove sono conservati
-* Possibilità di allegare ai documenti immagini, foto, scansioni e pdf.
-* Cassaforte per password, siti web, email, nomi utente, PIN, segreti OTP, note e segreti personalizzati
-* Inserimento automatico delle credenziali nelle app e nei siti web supportati
-* Generatore di password, categorie e preferiti, monitoraggio aggiornamenti e scadenze delle password
-* Importazione di credenziali da gestori di password compatibili
-* Organizzazione delle credenziali in categorie e preferiti
-* Autenticazione biometrica e blocco automatico della Cassaforte
-* Cancellazione automatica delle password copiate negli appunti
-* Backup completo e ripristino selettivo di dati, impostazioni e Cassaforte protetta da password
-* Wallet per carte fedeltà e biglietti, con barcode, QR Code e una o più foto per ogni elemento.
-* Scansione barcode tramite fotocamera
-* Backup completo con allegati inclusi
-* Backup delle impostazioni dell’app
-* Restore selettivo di dati e impostazioni
-* Sincronizzazione automatica tramite iCloud quando disponibile
-* Integrazione avanzata con Siri
-* Importazione da Calendario Apple
-* Importazione da Promemoria Apple
-* Importazione da CSV
-* Esportazione verso Calendario Apple
-* Esportazione in CSV
-* Esportazione in ICS
-* Supporto multilingua (Italiano, Inglese, Francese, Tedesco e Spagnolo)
-
-# 📱 Descrizione
-
-ForMemo ti aiuta a catturare, organizzare e ricordare ciò che conta davvero.
-
-La Dashboard integrata offre una panoramica immediata di ciò che richiede la tua attenzione. In un’unica schermata puoi visualizzare attività in ritardo, attività previste per oggi, attività imminenti ed elementi aperti di recente da Wallet, Documenti e Checklist di Viaggio o Progetto.
-
-La nuova vista Riepilogo raccoglie in un’unica schermata attività, note, documenti, Wallet, Checklist e Cassaforte.
-
-## 📝 Note
-
-ForMemo include una sezione dedicata alle note, separata dalle attività. Puoi creare, modificare e organizzare i tuoi appunti utilizzando la formattazione del testo, il grassetto, il corsivo, il sottolineato e gli elenchi puntati, con trattini e numerati. Puoi inoltre condividere le note, importarle da Note di Apple e utilizzare Siri per crearle.
-
-## Widget
-
-I widget di ForMemo permettono di visualizzare informazioni sulle attività e accedere rapidamente alle funzionalità disponibili direttamente dalla schermata Home di iPhone.
-
-Crea attività in modo naturale, arricchiscile con allegati, crea note, organizza documenti importanti, prepara checklist e ricevi promemoria intelligenti al momento giusto.
-
-Ogni attività genera automaticamente un avviso alla scadenza. Al momento della scadenza puoi scegliere se ricevere una notifica o una sveglia.
-
-Puoi aggiungere promemoria anticipati personalizzati oppure attivare una notifica globale da 1 a 7 giorni prima della scadenza per tutte le attività.
-
-Nelle impostazioni puoi scegliere se il badge dell’app deve aggiornarsi quando le attività diventano scadute oppure già al momento della notifica globale anticipata.
-
-Grazie all’integrazione avanzata con Siri puoi creare attività, cercare task tramite parole chiave e chiedere rapidamente cosa hai in programma oggi, domani, nel weekend, la prossima settimana o in una data specifica.
-
-ForMemo supporta attività ricorrenti con frequenza:
-
-* Oraria
-* Giornaliera
-* Settimanale
-* Mensile
-* Annuale
-
-Quando crei una ricorrenza, ForMemo crea le occorrenze selezionate come attività indipendenti. Ogni occorrenza può essere completata, modificata, riprogrammata o eliminata separatamente. Puoi definire quando la ricorrenza inizia, quando termina oppure quante occorrenze creare.
-
-Puoi associare una posizione a un’attività e ricevere automaticamente un promemoria quando arrivi a destinazione.
-
-Anche i documenti possono essere trovati facilmente salvando la posizione in cui sono collocati (cassetto, armadio, cartella, cassaforte...).
-
-Le attività con posizione possono essere visualizzate su una mappa interattiva con pin dedicati e accesso rapido ai dettagli.
-
-
-I filtri avanzati consentono di individuare rapidamente attività per categoria, priorità, periodo di scadenza, attività scadute o attività senza scadenza. Più filtri possono essere combinati contemporaneamente.
-
-Le viste Lista, Agenda, Gruppi, Settimanale e Calendario offrono modalità diverse per organizzare e consultare le tue attività.
-
-La nuova vista Agenda organizza le attività in una timeline giornaliera, mostrando gli impegni in base all'orario previsto. Puoi scegliere intervalli di 30 minuti, 1 ora, 2 ore o 3 ore, regolare l'altezza delle righe e nascondere le ore notturne. Le attività possono essere gestite direttamente dalla vista, completandole o riprogrammandole rapidamente.
-
-Puoi personalizzare completamente l’aspetto delle righe delle attività scegliendo angoli arrotondati, bordi, materiali e diversi stili grafici, adattando l’interfaccia alle tue preferenze.
-
-Le attività critiche, in scadenza o già scadute possono essere evidenziate automaticamente per aiutarti a individuare subito ciò che richiede attenzione.
-
-La funzione Riprogramma permette di spostare rapidamente una scadenza di ore o giorni senza modificare manualmente data e ora.
-
-A differenza dello Snooze, che ritarda temporaneamente una notifica, Riprogramma aggiorna direttamente la scadenza reale dell’attività. Per le attività già scadute è inoltre disponibile uno Snooze manuale che consente di posticipare rapidamente il promemoria senza modificare immediatamente la pianificazione.
-
-ForMemo include Checklist di Viaggio avanzate per vacanze, camper, auto, moto, bicicletta, trekking, fotografia e molte altre attività. Puoi creare modelli personalizzati, organizzare sezioni e condividere facilmente le checklist. Puoi creare anche Checklist di progetto.
-
-La sezione Documenti consente di gestire passaporti, carte d’identità, patenti, assicurazioni, tessere e qualsiasi altro documento importante, monitorandone le scadenze, ricevendo promemoria automatici e associando una collocazione per individuarli rapidamente.
-
-Il Wallet integrato permette di salvare e organizzare carte fedeltà e biglietti, con barcode e QR Code sempre disponibili, scansione tramite fotocamera e possibilità di associare una o più foto a ogni elemento.
-
-## 🔐 Cassaforte
-
-La Cassaforte ti permette di archiviare in modo sicuro password, nomi utente, indirizzi email, siti web, PIN, segreti OTP, note e segreti personalizzati. Puoi organizzare le credenziali in categorie, contrassegnarle come preferite e conservarle protette mediante l'autenticazione del dispositivo.
-
-Puoi generare password robuste, monitorarne gli aggiornamenti e le scadenze e utilizzare più segreti personalizzati per ogni credenziale.
-
-La Cassaforte supporta inoltre l'importazione di credenziali da gestori di password compatibili, facilitando il trasferimento dei tuoi account esistenti.
-
-L'accesso alla Cassaforte può essere protetto tramite Face ID, Touch ID o il codice del dispositivo. È inoltre disponibile il blocco automatico dopo un periodo di inattività.
-
-ForMemo supporta inoltre l'Inserimento automatico delle credenziali nelle app e nei siti web compatibili di iOS, permettendoti di accedere rapidamente ai tuoi account.
-
-Per una maggiore sicurezza puoi scegliere di cancellare automaticamente dagli appunti le password copiate dopo un intervallo di tempo configurabile.
-
-I backup possono includere anche i dati della Cassaforte. Durante la creazione del backup scegli una password dedicata, richiesta esclusivamente per il ripristino della Cassaforte. Questa password non può essere recuperata da ForMemo.
-
-Durante il ripristino puoi scegliere di recuperare soltanto la Cassaforte oppure qualsiasi altra combinazione di dati dell'app.
-
-Puoi creare backup completi di attività, promemoria, note, regole di ricorrenza, tag, priorità, posizioni, allegati, documenti, carte fedeltà, loghi, tickets, checklist di viaggio o di progetto, dati della Cassaforte e impostazioni dell’app.
-
-Le impostazioni supportate includono preferenze di aspetto, preferenze dell’app relative alle impostazioni supportate, impostazioni di navigazione, badge, gestione allegati e altre preferenze dell’app.
-
-È inoltre disponibile il restore selettivo, che permette di ripristinare soltanto le sezioni desiderate senza importare l’intero backup.
-
-Durante il ripristino puoi scegliere in modo indipendente quali dati recuperare, incluse attività, note, Cassaforte, carte fedeltà e tickets, checklist di viaggio o di progetto, documenti e impostazioni dell’app.
-
-I backup sono indipendenti dalla sincronizzazione iCloud e possono essere utilizzati per trasferire facilmente dati e impostazioni su un altro dispositivo. I dati vengono archiviati sul dispositivo e, quando iCloud è disponibile, sincronizzati con il tuo account iCloud personale.
-
-Puoi importare dati da Calendario Apple, Promemoria Apple e file CSV.
-
-Puoi esportare attività verso Calendario Apple oppure nei formati CSV e ICS.
-
-**Nota:** gli allegati non sono inclusi nelle operazioni di importazione ed esportazione CSV, ICS, Calendario e Promemoria Apple. Gli allegati sono inclusi esclusivamente nei backup completi.
-
-**Nota:** i dati della Cassaforte sono protetti durante il ripristino da una password scelta al momento della creazione del backup. Tale password non può essere recuperata.
-
-**Nota:** i promemoria basati sulla posizione richiedono le autorizzazioni di localizzazione necessarie al relativo funzionamento, inclusa l’autorizzazione in background quando richiesta da iOS.
-
-
-# 🔔 Notifiche
-
-ForMemo utilizza un sistema di notifiche progettato per essere affidabile e coerente:
-
-* Ogni attività genera un avviso alla scadenza; puoi scegliere se ricevere una notifica o una sveglia
-* I promemoria anticipati sono opzionali e configurabili per singola attività
-* È possibile attivare una notifica globale per tutte le attività da 1 a 7 giorni prima
-* Il badge può aggiornarsi alla scadenza oppure al momento della notifica globale
-* Le notifiche Snooze rispettano la scadenza dell’attività
-* È disponibile uno Snooze manuale anche per le attività già scadute
-* Riprogramma modifica direttamente la scadenza reale
-* Gli eventi vengono programmati in un'unica coda cronologica, nel rispetto del limite massimo di notifiche programmabili da iOS
-* Quando un evento viene consegnato e si libera uno spazio, ForMemo inserisce nella coda il successivo evento previsto in ordine cronologico tra quelli ancora da programmare
-
-# 🔐 Permessi
-
-ForMemo può richiedere l’accesso a:
-
-* Calendario Apple → per importare ed esportare eventi
-* Promemoria Apple → per importare attività
-* Notifiche → per ricordarti attività e scadenze
-* Fotocamera → per scansionare documenti, barcode, carte fedeltà e allegare immagini
-* Libreria foto → per selezionare immagini da allegare alle attività
-* Posizione → per associare luoghi alle attività, visualizzarle sulla mappa e ricevere promemoria all’arrivo
-* Microfono → per funzionalità di input vocale
-* Siri → per creare e cercare attività tramite comandi vocali
-* Inserimento automatico → per compilare automaticamente le credenziali salvate nella Cassaforte nelle app e nei siti web compatibili
-
-Le autorizzazioni vengono richieste quando necessarie alle funzionalità utilizzate e possono essere gestite dalle impostazioni di iOS.
-
-I dati sono gestiti dall’app sul dispositivo e, se la sincronizzazione iCloud è attiva, tramite i servizi Apple. Alcune funzioni di sistema, come mappe, ricerca di luoghi e promemoria basati sulla posizione, possono comportare il trattamento di dati da parte di Apple secondo le relative informative. ForMemo non utilizza un proprio account utente.
-
-# 🛠 Supporto
-
-Per supporto o segnalazioni:
-
-📧 formemo.app@gmail.com
-
-# 🔒 Privacy
-
-Leggi la nostra Privacy Policy:
-
-👉 [https://armandocorradini.github.io/formemo/](https://armandocorradini.github.io/formemo/privacy.html)
+ForMemo è un'app per iPhone e iPad pensata per organizzare attività,
+promemoria, note, checklist, documenti, carte fedeltà, biglietti e
+credenziali personali.
+
+ForMemo è un progetto indipendente, sviluppato e distribuito
+gratuitamente. Non include pubblicità, abbonamenti, acquisti in-app o un
+servizio proprietario di account utente.
+
+## Funzionalità
+
+-   Creazione e gestione di attività, categorie, priorità e scadenze
+-   Promemoria alla scadenza, con scelta tra notifica e sveglia quando
+    supportata
+-   Promemoria anticipati personalizzabili e notifica globale opzionale
+    da 1 a 7 giorni prima
+-   Dashboard e vista Riepilogo
+-   Badge dell'app personalizzabile
+-   Promemoria basati sulla posizione e visualizzazione delle attività
+    su mappa
+-   Snooze, Snooze manuale e Riprogramma
+-   Attività ricorrenti orarie, giornaliere, settimanali, mensili e
+    annuali
+-   Filtri avanzati e attività senza scadenza
+-   Viste Lista, Agenda, Giorni, Gruppi, Settimanale, Calendario e Mappa
+-   Aspetto delle righe personalizzabile
+-   Allegati: documenti, immagini, scansioni e registrazioni audio
+-   Note con formattazione e condivisione
+-   Importazione di note da Note di Apple
+-   Widget per la schermata Home
+-   Checklist di viaggio e di progetto, modelli e condivisione
+-   Gestione di documenti e relative scadenze
+-   Wallet per carte fedeltà e biglietti con codici a barre, QR Code e
+    immagini
+-   Scansione di codici tramite fotocamera
+-   Cassaforte per password, nomi utente, email, siti web, PIN, segreti
+    OTP, note e segreti personalizzati
+-   Generatore di password, categorie, preferiti e gestione delle
+    scadenze
+-   AutoFill delle credenziali nelle app e nei siti web compatibili
+-   Autenticazione del dispositivo e blocco automatico della Cassaforte
+-   Cancellazione automatica delle password copiate negli appunti,
+    secondo le impostazioni disponibili
+-   Backup, ripristino selettivo e trasferimento dei dati supportati
+-   Sincronizzazione tramite iCloud quando disponibile e attivata
+-   Integrazione con Siri
+-   Importazione da Calendario, Promemoria e CSV
+-   Esportazione verso Calendario e nei formati CSV e ICS
+-   Interfaccia multilingua
+
+## Descrizione
+
+ForMemo riunisce in un'unica app strumenti per organizzare attività
+quotidiane, informazioni personali e materiali che desideri tenere a
+portata di mano.
+
+La Dashboard offre una panoramica delle attività scadute, di quelle
+previste per oggi, delle attività imminenti e degli elementi aperti di
+recente. La vista Riepilogo raccoglie attività, note, documenti, Wallet,
+checklist e Cassaforte.
+
+### Attività e promemoria
+
+Puoi creare attività, assegnare categorie e priorità, impostare scadenze
+e aggiungere allegati. Le attività con scadenza possono generare un
+avviso alla scadenza. In base alle funzioni disponibili sul dispositivo
+e alle autorizzazioni concesse, puoi scegliere una notifica o una
+sveglia.
+
+Puoi aggiungere promemoria anticipati per singola attività oppure
+attivare una notifica globale da 1 a 7 giorni prima della scadenza. Il
+badge dell'app può essere configurato secondo le opzioni disponibili.
+
+ForMemo supporta attività ricorrenti con frequenza oraria, giornaliera,
+settimanale, mensile e annuale. Le occorrenze create sono gestite come
+attività indipendenti e possono essere completate, modificate,
+riprogrammate o eliminate separatamente. La ricorrenza può essere
+configurata con una data iniziale, una data finale o un numero di
+occorrenze.
+
+Snooze posticipa temporaneamente un avviso; Riprogramma modifica la
+scadenza dell'attività. Per le attività già scadute è disponibile anche
+lo Snooze manuale.
+
+Le funzioni di notifica e sveglia dipendono da iOS, dalle impostazioni e
+dalle autorizzazioni del dispositivo. La consegna all'orario previsto
+non può essere garantita in ogni circostanza. ForMemo non deve essere
+utilizzata come unico sistema per emergenze, attività critiche o
+situazioni che richiedono un avviso garantito.
+
+### Posizione e mappe
+
+Puoi associare un luogo a un'attività, visualizzare le attività su una
+mappa e impostare promemoria basati sulla posizione. Queste funzioni
+richiedono le autorizzazioni di localizzazione pertinenti e dipendono
+dai servizi Apple, dal dispositivo e dalla disponibilità delle
+informazioni geografiche.
+
+ForMemo non fornisce previsioni meteorologiche e non invia coordinate a
+fornitori esterni per ottenere previsioni meteo.
+
+### Note, documenti e checklist
+
+La sezione Note è separata dalle attività e consente di creare,
+modificare e organizzare appunti con gli strumenti di formattazione
+disponibili. Le note possono essere condivise e, dove supportato,
+importate da Note di Apple.
+
+Puoi organizzare checklist di viaggio e di progetto, utilizzare modelli,
+creare sezioni e condividere le checklist. La sezione Documenti consente
+di archiviare informazioni sui documenti, monitorarne le scadenze e
+annotare dove sono conservati.
+
+### Wallet
+
+Wallet permette di organizzare carte fedeltà e biglietti, memorizzando i
+dati e le immagini associati, inclusi codici a barre e QR Code. Puoi
+acquisire codici tramite la fotocamera. ForMemo non emette né convalida
+le carte o i biglietti: la loro validità e accettazione dipendono
+dall'emittente e dal servizio interessato.
+
+### Cassaforte
+
+La Cassaforte consente di archiviare credenziali e altri segreti,
+organizzarli in categorie e contrassegnarli come preferiti. I valori
+segreti, come password, PIN e segreti OTP, sono protetti mediante
+cifratura AES-GCM. I metadati descrittivi associati, come titoli,
+categorie, nomi utente, indirizzi email, siti web, note ed etichette,
+non sono cifrati da questo specifico meccanismo.
+
+L'accesso può essere protetto tramite Face ID, Touch ID o codice del
+dispositivo, secondo le capacità e le impostazioni di iOS. AutoFill è
+disponibile nelle app e nei siti web compatibili. La sicurezza dipende
+anche dalla protezione del dispositivo, del relativo account e dei
+backup.
+
+### Backup, ripristino e trasferimento
+
+ForMemo consente di creare backup dei dati supportati, inclusi, secondo
+le opzioni e la versione dell'app, attività, note, ricorrenze, allegati,
+documenti, carte, biglietti, checklist, dati della Cassaforte e
+impostazioni.
+
+I backup sono distinti dalla sincronizzazione iCloud e vengono salvati
+nella posizione scelta dall'utente. Il ripristino può consentire di
+selezionare le categorie da recuperare. Quando un backup include la
+Cassaforte, una password scelta dall'utente protegge il pacchetto
+contenente la chiave di cifratura della Cassaforte; tale password non
+cifra l'intero file di backup e non può essere recuperata dallo
+sviluppatore.
+
+È consigliabile creare e verificare una copia di backup indipendente
+prima di aggiornare l'app, cambiare dispositivo o eseguire operazioni di
+ripristino. Nessun backup garantisce il recupero di ogni dato in
+qualsiasi circostanza.
+
+L'importazione e l'esportazione tramite CSV, ICS, Calendario e
+Promemoria non includono gli allegati. Gli allegati sono inclusi nei
+backup completi quando previsto dalle opzioni disponibili.
+
+### Siri e integrazioni Apple
+
+ForMemo integra le funzionalità Apple supportate per creare e cercare
+attività, utilizzare comandi vocali e importare o esportare informazioni
+da Calendario e Promemoria. Il funzionamento dipende da iOS, dalle
+autorizzazioni, dalla lingua, dal dispositivo e dai servizi Apple.
+
+## Privacy e gestione dei dati
+
+ForMemo è progettata affinché i dati e i contenuti inseriti dall'utente
+rimangano sotto il controllo dell'utente. Lo sviluppatore non gestisce
+server proprietari, account utente o strumenti di accesso remoto per
+consultare o recuperare i contenuti conservati nell'app o negli account
+iCloud personali. Lo sviluppatore non dispone di accesso autonomo a tali
+contenuti e non intende acquisirlo.
+
+I dati sono conservati sul dispositivo e, se la sincronizzazione è
+attiva e disponibile, tramite i servizi Apple. Apple tratta i dati
+secondo i propri termini e le proprie informative. Le funzioni di
+sistema, come mappe, ricerca di luoghi, localizzazione, Siri, notifiche
+e iCloud, sono soggette alle impostazioni e alle condizioni dei
+rispettivi servizi.
+
+Lo sviluppatore può ricevere informazioni personali solo quando l'utente
+decide di comunicarle direttamente, ad esempio inviando un'email o
+condividendo volontariamente un report diagnostico. Prima di inviare
+materiali, l'utente dovrebbe verificarne il contenuto ed evitare di
+includere informazioni non necessarie.
+
+I report diagnostici di ForMemo sono progettati per escludere contenuti
+personali e identificativi non necessari e possono contenere
+informazioni tecniche e conteggi aggregati. Nessun sistema di filtraggio
+può essere descritto come garanzia assoluta per ogni possibile dato o
+situazione: l'utente può controllare il report prima di condividerlo.
+
+Per ulteriori dettagli consulta la [Privacy
+Policy](https://armandocorradini.github.io/formemo/privacy.html).
+
+## Permessi
+
+In base alle funzioni utilizzate, ForMemo può richiedere autorizzazioni
+per:
+
+-   Calendario: importazione ed esportazione di eventi
+-   Promemoria: importazione di attività
+-   Notifiche e sveglie: avvisi e promemoria
+-   Fotocamera: scansione di documenti, codici e acquisizione di
+    immagini
+-   Foto: selezione di immagini
+-   Posizione: luoghi, mappe e promemoria basati sulla posizione
+-   Microfono: registrazione di note vocali
+-   Siri: comandi vocali e integrazioni supportate
+-   AutoFill: compilazione delle credenziali nelle app e nei siti
+    compatibili
+
+Le autorizzazioni vengono richieste quando necessarie e possono essere
+gestite dalle impostazioni di iOS.
+
+## Limiti e responsabilità
+
+ForMemo è uno strumento generale di organizzazione personale. Non è un
+dispositivo medico, un sistema certificato di allarme o sicurezza, un
+servizio di emergenza né un sistema di monitoraggio professionale.
+
+Notifiche, sveglie, promemoria basati sulla posizione, mappe,
+riconoscimento vocale, sincronizzazione e ripristino dipendono anche da
+iOS, dal dispositivo, dalle autorizzazioni, dalla connettività e dai
+servizi di terzi. Possono verificarsi ritardi, indisponibilità, errori o
+perdita di dati. Non affidarti esclusivamente a ForMemo per attività
+urgenti, scadenze legali, salute, sicurezza o altre situazioni in cui un
+mancato avviso possa causare danni.
+
+Mantieni copie di backup indipendenti e proteggi il dispositivo,
+l'account Apple, i file esportati e le password di backup. L'app non
+offre un servizio remoto di recupero dei dati. Le informazioni complete
+sulle condizioni e sui limiti d'uso sono riportate nel Disclaimer
+disponibile nell'app.
+
+## Supporto
+
+Per domande o segnalazioni: formemo.app@gmail.com
+
+## Privacy Policy
+
+https://armandocorradini.github.io/formemo/privacy.html
