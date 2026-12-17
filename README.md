@@ -19,7 +19,7 @@ servizio proprietario di account utente.
 -   Badge dell'app personalizzabile
 -   Promemoria basati sulla posizione e visualizzazione delle attività
     su mappa
--   Snooze, Snooze manuale e Riprogramma
+-   Snooze, Snooze manuale e Riprogrammazione
 -   Attività ricorrenti orarie, giornaliere, settimanali, mensili e
     annuali
 -   Filtri avanzati e attività senza scadenza
@@ -47,7 +47,7 @@ servizio proprietario di account utente.
 -   Integrazione con Siri
 -   Importazione da Calendario, Promemoria e CSV
 -   Esportazione verso Calendario e nei formati CSV e ICS
--   Interfaccia multilingua
+-   Interfaccia multilingua: italiano, inglese, francese, tedesco e spagnolo
 
 ## Descrizione
 
@@ -57,7 +57,7 @@ portata di mano.
 
 La Dashboard offre una panoramica delle attività scadute, di quelle
 previste per oggi, delle attività imminenti e degli elementi aperti di
-recente. La vista Riepilogo raccoglie attività, note, documenti, Wallet,
+recente. La vista Riepilogo raccoglie numeriche di attività, note, documenti, Wallet,
 checklist e Cassaforte.
 
 ### Attività e promemoria
@@ -97,8 +97,8 @@ richiedono le autorizzazioni di localizzazione pertinenti e dipendono
 dai servizi Apple, dal dispositivo e dalla disponibilità delle
 informazioni geografiche.
 
-ForMemo non fornisce previsioni meteorologiche per non inviare coordinate a
-fornitori esterni per ottenere previsioni meteo.
+ForMemo non fornisce previsioni meteorologiche per non dover inviare coordinate a
+fornitori esterni.
 
 ### Note, documenti e checklist
 
