@@ -97,7 +97,7 @@ richiedono le autorizzazioni di localizzazione pertinenti e dipendono
 dai servizi Apple, dal dispositivo e dalla disponibilità delle
 informazioni geografiche.
 
-ForMemo non fornisce previsioni meteorologiche e non invia coordinate a
+ForMemo non fornisce previsioni meteorologiche per non inviare coordinate a
 fornitori esterni per ottenere previsioni meteo.
 
 ### Note, documenti e checklist
