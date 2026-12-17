@@ -243,4 +243,4 @@ Per domande o segnalazioni: formemo.app@gmail.com
 
 ## Privacy Policy
 
-https://github.com/armandocorradini/formemo/blob/main/privacy.html
+https://armandocorradini.github.io/formemo/privacy.html
